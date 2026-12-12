@@ -1,5 +1,10 @@
 # CHANGELOG
 
+**2026-12-12**
+* Updated stack:
+  * Alpine Linux 3.25
+  * Python 3.15.3
+
 **2026-11-16**
 * Updated stack:
   * Python 3.15.2

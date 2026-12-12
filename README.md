@@ -4,9 +4,10 @@ This is a Python Docker image based on the Python Alpine Linux docker image.
 GitHub URL: https://github.com/aviumlabs/python-img
 
 ## Recent Updates
-**2026-11-16**
+**2026-12-12**
 * Updated stack:
-  * Python 3.15.2
+  * Alpine Linux 3.25
+  * Python 3.15.3
 
 ## Build an Image
 
